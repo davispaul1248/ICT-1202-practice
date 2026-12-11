@@ -8,5 +8,6 @@ int main()
     printf("Height: \t\t1.65m\n");
     printf("Weight: \t\t61kg\n");
     printf("Age: \t\t\t21 years\n");
+    printf("nationality: \t\tUgandan\n");
     return 0;
 }
